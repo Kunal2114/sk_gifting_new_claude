@@ -9,7 +9,7 @@ export const site = {
   phoneDisplay: '+91 91087 79993',
   phoneTel: '+919108779993',
   whatsapp: '919108779993', // country code + number, no "+"
-  address: ['235 , BINNAMANGALA , 2nd Floor', '13th Cross Road , Indiranagar 2nd Stage', 'Bengaluru, Karnataka 560038'],
+  address: ['235, 2nd Floor, 13th Cross Rd', 'Indira Nagar II Stage, Hoysala Nagar, Indiranagar', 'Bengaluru, Karnataka 560038'],
   gstin: '29AEOPK3990D1Z4',
   hours: 'Mon–Sat, 10:00 am – 6:30 pm',
 };
